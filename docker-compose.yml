@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - demo-data:/app/.demo-data
+    restart: unless-stopped
+volumes:
+  demo-data:
